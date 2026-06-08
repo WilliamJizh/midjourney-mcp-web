@@ -1,0 +1,11 @@
+Midjourney MCP Web is a modified derivative of Lala-0x3f/mj-mcp:
+
+  https://github.com/Lala-0x3f/mj-mcp
+
+The upstream project is licensed under GPL-3.0. This project is distributed
+under GPL-3.0-or-later and keeps the same general MCP tool concept while
+updating the Midjourney web flow and adding project documentation/tests.
+
+Midjourney is a trademark or service mark of its respective owner. This project
+is unofficial and is not affiliated with Midjourney.
+
