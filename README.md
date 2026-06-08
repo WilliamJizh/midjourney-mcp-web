@@ -109,14 +109,14 @@ Do not paste these values into public chats, issues, logs, or commits.
 ## Example Prompt
 
 ```text
-Monet garden --profile 2bta758 --stylize 200
+A peaceful impressionist garden with water lilies and soft morning light --stylize 200
 ```
 
 Call the MCP tool with:
 
 ```json
 {
-  "prompt": "Monet garden --profile 2bta758 --stylize 200",
+  "prompt": "A peaceful impressionist garden with water lilies and soft morning light --stylize 200",
   "aspect_ratio": "3:4"
 }
 ```
@@ -152,4 +152,3 @@ git grep -n -I -E 'TOKEN_R=|TOKEN_I=|AuthUserTokenV3_[ri]=[^\"[:space:]]+|gho_|s
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
-
